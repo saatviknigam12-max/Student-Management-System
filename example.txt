@@ -1,0 +1,4 @@
+Hello Python!
+I am learning File Handling.
+This is Week 2 Friday practice.
+This line was added using append mode.
